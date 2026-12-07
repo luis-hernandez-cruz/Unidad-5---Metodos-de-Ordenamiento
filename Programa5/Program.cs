@@ -66,7 +66,7 @@ namespace Programa5_Tiempos
                 "SincronizarCache", "FiltrarRegistros", "CalcularEstadisticas", "CompactarMemoria"
             };
 
-            int cantidad = LeerEnteroPositivo("¿Cuántas mediciones deseagenerar?: ");
+            int cantidad = LeerEnteroPositivo("¿Cuántas mediciones desea generar?: ");
             Random rnd = new Random();
 
             for (int i = 0; i < cantidad; i++)
